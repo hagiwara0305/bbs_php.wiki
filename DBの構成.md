@@ -24,9 +24,6 @@ CREATE TABLE `chat_table` (
   `user_id` int(11) NOT NULL,
   `comment` text CHARACTER SET utf8 COLLATE utf8_bin NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
-INSERT INTO `chat_table` (`id`, `user_id`, `comment`) VALUES
-(1, 4, 'test\n'),
-(2, 1, 'aaa\n');
 CREATE TABLE `user` (
   `id` int(11) NOT NULL,
   `user_name` varchar(255) CHARACTER SET utf8 COLLATE utf8_bin DEFAULT NULL,
