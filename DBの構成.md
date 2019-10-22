@@ -9,6 +9,7 @@
 * user_name varchar(255) utf8_bin
 * password varchar(255) utf8_bin
 
+## テーブルのSQL
 ```
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 SET AUTOCOMMIT = 0;
